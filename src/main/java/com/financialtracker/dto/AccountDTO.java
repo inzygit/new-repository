@@ -1,0 +1,70 @@
+package com.financialtracker.dto;
+
+public class AccountDTO {
+	private long id;
+	private String accountName;
+	private String userName;
+	private  int basicAmount;
+	private String status;
+	private String accountType;
+	public AccountDTO() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	public AccountDTO(long id, String accountName, String userName, int basicAmount, String status, String accountType ) {
+		super();
+		this.id = id;
+		this.accountName = accountName;
+		this.userName = userName;
+		this.basicAmount = basicAmount;
+		this.status = status;
+		this.accountType=accountType;
+	}
+	
+	public long getId() {
+		return id;
+	}
+	public void setId(long id) {
+		this.id = id;
+	}
+	public String getAccountName() {
+		return accountName;
+	}
+	public void setAccountName(String accountName) {
+		this.accountName = accountName;
+	}
+	public String getUserName() {
+		return userName;
+	}
+	public void setUserName(String userName) {
+		this.userName = userName;
+	}
+	public int getBasicAmount() {
+		return basicAmount;
+	}
+	public void setBasicAmount(int basicAmount) {
+		this.basicAmount = basicAmount;
+	}
+	public String getStatus() {
+		return status;
+	}
+	public void setStatus(String status) {
+		this.status = status;
+	}
+	public String getAccountType() {
+		return accountType;
+	}
+	public void setAccountType(String accountType) {
+		this.accountType =accountType;
+	}
+
+	@Override
+	public String toString() {
+		return "AccountDTO [id=" + id + ", accountName=" + accountName + ", userName=" + userName + ", basicAmount="
+				+ basicAmount + ", status=" + status + ", accountType=" + accountType + "]";
+	}
+	
+
+	
+}
